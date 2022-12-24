@@ -1,5 +1,3 @@
-# Spell Swap
-
 You can change the spells you want active on benches (currently all spells are available)
 
 ### Soul Spells
