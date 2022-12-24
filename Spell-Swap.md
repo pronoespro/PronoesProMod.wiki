@@ -1,4 +1,5 @@
 You can change the spells you want active on benches (currently all spells are available)
+If you buy the spell and don't do the arena for that specific one, casting the spell will require dream essence, doing the default one if you run out
 
 ### Soul Spells
 
